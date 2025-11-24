@@ -38,10 +38,12 @@
 .header-center .header-1 select{
  border-radius: 20px;
  border: none;
- padding: 20px 60px;
+ padding: 20px 50px;
  color: #9f9e9e;
  font-size: 20px;
-} 
+}
+
+
 
 .header-center .header-1{
   position: relative;
@@ -74,7 +76,7 @@ left: 10px;
 .header-center .header-1 input{
   border-radius: 20px;
   border: none;
-  padding: 20px 60px;
+  padding: 20px 50px;
   color: #9f9e9e;
   font-size: 20px;
 }
