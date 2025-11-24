@@ -1,0 +1,14 @@
+html{
+  background: #F2F5F8;
+}
+.container{ 
+  display: grid;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1400px;
+  margin: 0 auto;
+  
+
+}
